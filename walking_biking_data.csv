@@ -1,0 +1,53 @@
+City,%Walk,WalkFat10k,%Bike,BikeFat10k
+Boston,15,2,1,8
+Washington DC,14,3,5,4
+San Francisco,12,4,4,5
+New York,11,4,2,7
+Seattle,10,5,3,6
+Philadelphia,9,5,2,10
+Baltimore,8,8,2,12
+Chicago,8,5,2,8
+Minneapolis,7,5,4,5
+Portland OR,7,4,6,3
+Milwaukee,6,12,, 
+Atlanta,6,13,2,15
+Denver,6,9,3,7
+Miami,5,15,2,14
+Cleveland,5,14,2,13
+Oakland,4,10,3,8
+Los Angeles,4,12,2,10
+Tucson,4,30,1,18
+Detroit,4,15,, 
+Sacramento,3,9,3,6
+San Diego,3,6,2,7
+Columbus,3,10,1,8
+Omaha,3,11,1,10
+Austin,3,12,1,12
+Long Beach,2,8,, 
+Louisville,2,16,1,22
+Virginia Beach,2,18,1,20
+Charlotte,2,15,1,15
+Kansas City MO,2,20,1,23
+Indianapolis,2,21,1,30
+Houston,2,22,1,12
+Colorado Springs,2,14,1,16
+Albuquerque,2,23,, 
+Nashville metro,2,20,1,14
+Raleigh,2,18,, 
+Phoenix,2,25,, 
+Memphis,1,26,1,20
+Dallas,1,24,1,25
+San Antonio,1,15,1,16
+Tulsa,1,20,1,18
+Arlington TX,1,23,1,28
+Las Vegas,1,28,1,28
+Mesa,1,16,1,22
+San Jose,1,10,, 
+Oklahoma City,1,22,1,20
+Fresno,1,35,, 
+Wichita KS,1,40,, 
+Jacksonville,1,30,, 
+Fort Worth,1,28,1,26
+Kansas City KS,, ,1,18
+Chandler,, ,1,25
+El Paso,, ,1,20
